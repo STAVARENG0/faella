@@ -230,5 +230,19 @@
     ],
     "createdAt": 1798055328359,
     "status": "published"
+  },
+  {
+    "id": "1798055467068",
+    "title": "Mary Amigurumi Keychain",
+    "price": 14.9,
+    "description": "Carry a little faith and love wherever you go. ❤️\n\nThis beautiful Virgin Mary keychain is lovingly handmade using the Amigurumi crochet technique. Featuring a delicate light blue mantle with elegant golden details and a beautiful golden crown, this little creation is full of charm and meaning.\n\nPerfect as a meaningful gift for someone special, a Catholic keepsake, or a lovely accessory for your keys, handbag or backpack.\n\nProduct Details:\n\n* Handmade crochet Amigurumi.\n* Beautiful light blue mantle with golden trim.\n* Delicate golden crown.\n* Metal keychain ring and chain.\n* Lightweight and easy to carry.\n* Each piece is individually handcrafted with love.\n\nA lovely little reminder of faith, protection and devotion.\n\n✨ Handmade with love by FaellaCrafts.",
+    "category": "Keychains",
+    "stock": 3,
+    "image": "https://res.cloudinary.com/dlskyrrak/image/upload/f_auto,q_auto:good/v1798055468/faella/products/1798055467068_1798055467798_8356f2fd05ad.png",
+    "gallery": [
+      "https://res.cloudinary.com/dlskyrrak/image/upload/f_auto,q_auto:good/v1798055470/faella/products/1798055467068_1798055470180_f7ea475fd7e3.jpg"
+    ],
+    "createdAt": 1798055471206,
+    "status": "published"
   }
 ]
